@@ -1,0 +1,8 @@
+.likes-dialog { width: min(360px, 92vw); padding: 0; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); }
+.likes-dialog::backdrop { background: var(--overlay); }
+.likes-head { display: flex; align-items: center; justify-content: space-between; padding: .7rem .9rem; border-bottom: 1px solid var(--line); }
+.likes-head h2 { font-size: .95rem; margin: 0; }
+.likes-list { list-style: none; margin: 0; padding: .35rem; max-height: 60vh; overflow-y: auto; }
+.likes-list a { display: flex; align-items: center; gap: .6rem; padding: .45rem .5rem; border-radius: 9px; color: var(--ink); text-decoration: none; font-weight: 650; font-size: .9rem; }
+.likes-list a:hover { background: var(--soft); }
+.likes-dialog > .muted, .likes-dialog > .loading { padding: .9rem; display: block; }

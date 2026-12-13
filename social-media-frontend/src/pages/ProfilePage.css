@@ -1,0 +1,13 @@
+.profile-card { overflow: hidden; }
+.profile-banner { display: flex; align-items: center; justify-content: flex-end; height: 108px; padding-right: 24px; overflow: hidden; background: var(--accent-soft); color: var(--accent); }
+.profile-banner svg { opacity: .45; }
+.profile-details { padding: 0 22px 21px; }
+.profile-top { display: flex; align-items: flex-end; justify-content: space-between; gap: 10px; margin: -32px 0 12px; position: relative; }
+.profile-top .avatar { outline: 4px solid var(--surface); }
+.avatar-zoom { padding: 0; border: 0; background: none; border-radius: 50%; cursor: zoom-in; display: inline-flex; }
+.profile-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .5rem; }
+.profile-details h2 { font-size: 1.49rem; letter-spacing: -.04em; font-weight: 760; overflow-wrap: anywhere; }
+.profile-form { margin-top: 14px; padding: 20px; }
+.profile-form h2 { margin-bottom: 1.1rem; }
+.profile-saved { color: var(--accent); margin-top: .9rem; }
+.profile-bio { overflow-wrap: anywhere; white-space: pre-wrap; }

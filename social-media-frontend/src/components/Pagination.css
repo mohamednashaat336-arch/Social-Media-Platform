@@ -1,0 +1,2 @@
+.pager { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin: .4rem 0; }
+.pager .btn { font-size: .83rem; }

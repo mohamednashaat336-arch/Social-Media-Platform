@@ -1,0 +1,12 @@
+.composer { padding: 17px 19px; }
+.composer textarea { background: var(--soft); min-height: 118px; resize: vertical; }
+.composer-actions { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 12px; }
+.composer .alert { margin: .75rem 0 0; }
+.upload-label { display: inline-flex; align-items: center; gap: .45rem; font-size: .89rem; color: var(--muted); font-weight: 675; cursor: pointer; min-width: 0; }
+.upload-label:focus-within { outline: 2px solid var(--accent); outline-offset: 4px; }
+.upload-label span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.upload-label svg { flex: none; }
+
+@media (max-width: 360px) {
+  .composer { padding-inline: 13px; }
+}

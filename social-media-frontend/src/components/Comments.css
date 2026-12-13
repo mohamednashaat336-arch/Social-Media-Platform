@@ -1,0 +1,5 @@
+.comments { padding-top: .8rem; border-top: 1px solid var(--line); margin-top: .35rem; }
+.comment { display: flex; align-items: flex-start; gap: .55rem; margin-bottom: .65rem; }
+.comment-body { padding: .44rem .68rem; border-radius: 9px; background: var(--soft); font-size: .86rem; min-width: 0; }
+.comment-body strong, .comment-body a { display: block; }
+.comment-body p { overflow-wrap: anywhere; white-space: pre-wrap; }

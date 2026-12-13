@@ -1,0 +1,9 @@
+.notification-tools { display: flex; flex-wrap: wrap; justify-content: flex-end; margin-bottom: .7rem; gap: .3rem; }
+.notification-list { overflow: hidden; }
+.notification-row { display: flex; align-items: center; gap: 12px; padding: 14px 16px; }
+.notification-open { display: flex; align-items: center; gap: 12px; width: 100%; padding: 0; border: 0; background: none; color: inherit; text-align: left; cursor: pointer; }
+.notification-open:disabled { cursor: default; }
+.notification-row.unread { background: var(--soft); }
+.notification-copy { flex: 1; overflow-wrap: anywhere; }
+.unread-label { color: var(--accent); font-size: .72rem; font-weight: 750; padding-left: .6rem; }
+.notification-row + .notification-row { border-top: 1px solid var(--line); }

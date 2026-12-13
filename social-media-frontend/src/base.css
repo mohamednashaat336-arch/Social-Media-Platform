@@ -1,0 +1,29 @@
+body { background: var(--canvas); color: var(--ink); font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; }
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:hover { color: var(--accent); }
+button, a, input, textarea { touch-action: manipulation; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.muted { color: var(--muted); }
+.eyebrow { color: var(--accent); font-size: .71rem; font-weight: 750; letter-spacing: .15em; text-transform: uppercase; margin-bottom: .65rem; }
+.surface { background: var(--surface); border: 1px solid var(--line); border-radius: 17px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; border-radius: 9px; font-weight: 650; }
+.btn-brand { --bs-btn-color: var(--button-text); --bs-btn-bg: var(--brand-button); --bs-btn-border-color: var(--brand-button); --bs-btn-hover-color: var(--button-text); --bs-btn-hover-bg: var(--brand-hover); --bs-btn-hover-border-color: var(--brand-hover); --bs-btn-active-color: var(--button-text); --bs-btn-active-bg: var(--brand-hover); --bs-btn-active-border-color: var(--brand-hover); --bs-btn-disabled-color: var(--button-text); --bs-btn-disabled-bg: var(--brand-button); --bs-btn-disabled-border-color: var(--brand-button); }
+.btn-quiet, .btn-icon { --bs-btn-color: var(--muted); --bs-btn-hover-color: var(--ink); --bs-btn-hover-bg: var(--soft); --bs-btn-active-color: var(--ink); --bs-btn-active-bg: var(--soft); --bs-btn-disabled-color: var(--muted); }
+.btn-icon { width: 38px; height: 38px; padding: 0; flex: none; }
+.form-control { border-color: var(--line); color: var(--ink); background-color: var(--surface); border-radius: 9px; }
+.form-control:focus { color: var(--ink); background-color: var(--surface); border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.form-control::placeholder { color: var(--muted); opacity: 1; }
+.field-label { display: block; font-size: .9rem; font-weight: 650; margin-bottom: 1rem; }
+.field-label .form-control { margin-top: .4rem; min-height: 44px; }
+
+.person { display: flex; align-items: center; gap: .7rem; min-width: 0; }
+.page-heading { margin-bottom: 24px; }
+.page-heading h1 { margin-bottom: .35rem; }
+.feed-stack { display: grid; gap: 13px; min-width: 0; }
+.list-title { font-size: 1.07rem; font-weight: 750; margin: 0; }
+.narrow-column { max-width: 745px; }
+.page-heading h1 { font-size: clamp(2rem, 4vw, 3rem); font-weight: 770; letter-spacing: -.06em; }
+
+@media (max-width: 760px) {
+  .page-heading { margin-bottom: 16px; }
+}
